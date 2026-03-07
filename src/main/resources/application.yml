@@ -1,5 +1,5 @@
 server:
-  port: 80
+  port: 8080
 
 
 spring:
@@ -15,3 +15,10 @@ spring:
 
 mybatis:
   mapper-locations: classpath*:mapper/*Mapper.xml
+
+# 微信小程序配置
+wx:
+  miniprogram:
+    env-id: ${WX_ENV_ID:}  # 云开发环境ID，通过环境变量配置
+    appid: ${WX_APPID:}   # 小程序APPID，通过环境变量配置
+    secret: ${WX_SECRET:} # 小程序SECRET，通过环境变量配置
